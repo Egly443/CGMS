@@ -1,0 +1,30 @@
+name = "cgms"
+version = "0.1.0"
+keywords = ["math", "mathlib", "combinatorics", "ramsey-theory"]
+defaultTargets = ["CGMS"]
+requiresModuleSystem = true
+lintDriver = "batteries/runLinter"
+testDriver = "CGMSTest"
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+# The finished library: Mathlib's standard linters, and every warning is an error.
+[[lean_lib]]
+name = "CGMS"
+
+[lean_lib.leanOptions]
+weak.linter.mathlibStandardSet = true
+warningAsError = true
+
+# Tests: definition audit, downstream use of the public API and axiom locks. `lake test` builds it.
+[[lean_lib]]
+name = "CGMSTest"
+globs = ["CGMSTest.+"]

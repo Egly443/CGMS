@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: >-
+  If you use this library, please cite it as below, and also cite the paper of Campos, Griffiths,
+  Morris and Sahasrabudhe and L. C. Paulson's Isabelle/HOL formalisation in the Archive of Formal
+  Proofs, the original version from which this Lean library is translated.
+title: "CGMS: an exponential improvement for diagonal Ramsey, in Lean 4"
+type: software
+authors:
+  - given-names: Brian
+    family-names: Sanders
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/Egly443/CGMS"
+keywords:
+  - Lean 4
+  - Mathlib
+  - Ramsey theory
+  - formal verification
+abstract: >-
+  A Lean 4 and Mathlib formalisation of the theorem of Campos, Griffiths, Morris and Sahasrabudhe
+  that the diagonal Ramsey number satisfies R(k, k) <= (4 - epsilon)^k for all large k, translated
+  from L. C. Paulson's Isabelle/HOL development in the Archive of Formal Proofs. The code was
+  generated with AI assistance under human guidance.
+references:
+  - type: article
+    authors:
+      - family-names: Campos
+        given-names: Marcelo
+      - family-names: Griffiths
+        given-names: Simon
+      - family-names: Morris
+        given-names: Robert
+      - family-names: Sahasrabudhe
+        given-names: Julian
+    title: "An exponential improvement for diagonal Ramsey"
+    journal: "Annals of Mathematics"
+    volume: 203
+    issue: 3
+    start: 869
+    end: 932
+    year: 2026
+    doi: "10.4007/annals.2026.203.3.4"
+  - type: software
+    authors:
+      - family-names: Paulson
+        given-names: Lawrence C.
+    title: "An Exponential Improvement for Diagonal Ramsey"
+    notes: "Archive of Formal Proofs, Isabelle/HOL formalisation"
+    year: 2024
+    url: "https://isa-afp.org/entries/Diagonal_Ramsey.html"
+  - type: software
+    authors:
+      - family-names: Paulson
+        given-names: Lawrence C.
+    title: "Ramsey Number Bounds"
+    notes: "Archive of Formal Proofs, Isabelle/HOL formalisation"
+    year: 2024
+    url: "https://isa-afp.org/entries/Ramsey_Bounds.html"
+  - type: conference-paper
+    authors:
+      - family-names: Paulson
+        given-names: Lawrence C.
+    title: "Formalising new mathematics in Isabelle: diagonal Ramsey"
+    collection-title: "16th International Conference on Interactive Theorem Proving (ITP 2025)"
+    year: 2025
+    doi: "10.4230/LIPIcs.ITP.2025.18"
